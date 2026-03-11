@@ -1,0 +1,1 @@
+# blazonhunt-privacy
